@@ -9,7 +9,7 @@
 
 ---
 
-## Daksh Sharma | [*Product Space*](https://products-daksh.vercel.app/)
+## Daksh Sharma | [*Product Space*](https://frypan05.github.io/)
 **Software Engineer | Cloud Infrastructure**
 
 I design and build **high-performance backend systems** focused on scalability and developer-centric tooling I wish existed.  
