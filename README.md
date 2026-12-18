@@ -15,8 +15,6 @@
 I design and build **high-performance backend systems** focused on scalability and developer-centric tooling I wish existed.  
 My work sits at the intersection of **microservices Architecture, Automated infrastructure, and Low Latency - High Throughput Engineering**.
 
-If you're a Non-Tech, I make systems ultra fast and make sure you don't see the 'Oops! there's an issue with our services, come back later.' when you're surfing the internet.
-
 ---
 ![social-network-banner (1)](https://github.com/user-attachments/assets/48923112-da18-4f98-9db0-78bd75f6b956)
 
